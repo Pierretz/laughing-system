@@ -1,6 +1,8 @@
 # laughing-system
 README
 About
+firstly please execute the get_auto script so as you can get the ip this just checks if the android is rooted this might be your one step towards achiveing a goal
+atleast maybe
 
 rooted_cheker_net.sh is a Bash script that scans a list of Android devices over the network using ADB (Android Debug Bridge) and checks whether each device is rooted.
 
@@ -22,6 +24,8 @@ Use this script only on devices you own or have explicit permission to test. Una
 Requirements
 
 Linux/Unix environment with Bash
+
+bettercap intalled
 
 adb installed and accessible in your system’s PATH
 
