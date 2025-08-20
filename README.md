@@ -2,7 +2,7 @@
 README
 About
 
-get_ips.sh is a Bash script that scans a list of Android devices over the network using ADB (Android Debug Bridge) and checks whether each device is rooted.
+rooted_cheker_net.sh is a Bash script that scans a list of Android devices over the network using ADB (Android Debug Bridge) and checks whether each device is rooted.
 
 The script:
 
