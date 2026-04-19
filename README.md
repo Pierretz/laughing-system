@@ -17,7 +17,10 @@ Runs root checks in parallel for faster scanning.
 Saves results into log files for easy review.
 
 This tool is useful for administrators, security testers (in authorized environments), and developers managing multiple Android devices.
-
+Disadvantages:
+--  Slow --
+-- Might not be realtime if it's a large network and dhcp serve has a lease time of 30min or Less 😂 --
+--Complicated to use if you wont understand --
 ⚠️ Disclaimer:
 Use this script only on devices you own or have explicit permission to test. Unauthorized use may be illegal.
 
